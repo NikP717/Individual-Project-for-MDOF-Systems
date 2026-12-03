@@ -88,7 +88,7 @@ class MassSpringDamperSystem():
         def _dynamic_force(t): 
             return F[0]*np.cos(fq*2*np.pi*t)
 
-        def _ndof_system_state_space(t, x):
+        def _ndof_system_state_space(t, x): 
             q = x[:N]
             q_dot = x[N:]
             F_current = F.copy()
